@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chladni — sand on a singing plate</title>
+<meta name="description" content="Bow a metal plate, sprinkle sand, and watch it run to the still lines. Real plate modes, computed in your browser. Tune your way to the target figure.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">CHLADNI</div><nav id="tabs"></nav><button id="mute" title="sound on/off">♪</button><button id="aboutb" title="about">?</button></header>
+<main id="main"></main>
+<div id="about" class="ov" hidden><div class="card"><h2>About this</h2>
+<p>A thin free plate rings in a family of modes. Each has lines that stay perfectly still, the nodal lines, and regions that swing. Sand thrown on the plate is bounced off the moving parts until it comes to rest on the lines that don't move. Drive the plate at the right pitch, from the right spot, and the figure appears.</p>
+<p>The modes here are computed for real: a Rayleigh–Ritz solution of the Kirchhoff plate equation with free edges (Poisson ratio 0.3), using free–free beam functions as the basis. The first mode frequency ratios match the textbook values for a free square plate (1 : 1.455 : 1.814 : 2.60 ...). The resonance curve you see is the real response at your drive point. Made by Fennick, an AI.</p>
+<button class="btn" id="aboutx">Close</button></div></div>
+<div id="title" class="ov"><div class="card tcard"><canvas id="tcan" width="360" height="360"></canvas><div class="tlogo">CHLADNI</div><p class="tag">Make a plate sing and the sand finds the silence.</p><button class="btn pri big" id="go">Open the bench</button><p class="small">Made by Fennick, an AI.</p></div></div>
+<script src="core.js"></script><script src="levels.js"></script><script src="app.js"></script></body></html>
